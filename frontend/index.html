@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Deadline Tutor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>📚 Deadline Tutor</h1>
+    <p>Set your course access deadline and get reminders!</p>
+
+    <form id="deadlineForm">
+      <label for="course">Course Name:</label>
+      <input type="text" id="course" placeholder="Enter course name" required>
+
+      <label for="date">Access Deadline:</label>
+      <input type="date" id="date" required>
+
+      <button type="submit">Save Deadline</button>
+    </form>
+
+    <div id="reminder" class="reminder"></div>
+  </div>
+  
+
+  <script src="script.js"></script>
+</body>
+</html>
